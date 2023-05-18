@@ -67,8 +67,6 @@ def get_playlist(prompt, count=8):
     playlist = json.loads(response["choices"][0]["message"]["content"])
     return playlist
 
-    # print(playlist)
-
 
 def add_songs_to_spotify(playlist_prompt, playlist):
     # Sign up as a developer and register your app at https://developer.spotify.com/dashboard/applications
